@@ -1,0 +1,10 @@
+C:\Users\Student\source\repos\lab3msoa\bin\Debug\lab3msoa.exe.config
+C:\Users\Student\source\repos\lab3msoa\bin\Debug\lab3msoa.exe
+C:\Users\Student\source\repos\lab3msoa\bin\Debug\lab3msoa.pdb
+C:\Users\Student\source\repos\lab3msoa\obj\Debug\lab3msoa.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\lab3msoa\obj\Debug\lab3msoa.Form1.resources
+C:\Users\Student\source\repos\lab3msoa\obj\Debug\lab3msoa.Properties.Resources.resources
+C:\Users\Student\source\repos\lab3msoa\obj\Debug\lab3msoa.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\lab3msoa\obj\Debug\lab3msoa.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\lab3msoa\obj\Debug\lab3msoa.exe
+C:\Users\Student\source\repos\lab3msoa\obj\Debug\lab3msoa.pdb
